@@ -10,4 +10,4 @@ Welcome to the Team_Team5_CS-GY-6063-Fall2021 wiki!
 ## Individual
 ## Administrator 
 # Epics
-## Account Registration & Management - Food Redistributors & Restaurants
+## Account Registration & Management - Food Redistributor & Restaurant
