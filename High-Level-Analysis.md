@@ -30,4 +30,25 @@ The administrator is a user who has the ability to modify and delete/remove post
 
 
 # Epics
+
 ## Account Registration & Management - Food Redistributor & Restaurant
+
+## Post on Social Platform - Food Redistributor
+
+## Finalize Meet Time - Food Redistributor
+
+## Post Available Meet Time - Restaurant
+
+## Post Available Food - Restaurant
+
+## Search for Food - Individual
+
+## Donate Food - Individual
+
+## Connect with Others - Individual
+
+## Volunteer - Individual
+
+## Authenticate Food Redistributors/Restaurants - Administrator
+
+## Moderate Social Platform - Administrator
