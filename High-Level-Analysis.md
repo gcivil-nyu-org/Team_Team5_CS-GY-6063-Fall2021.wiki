@@ -35,7 +35,7 @@ The administrator is a user who has the ability to modify and delete/remove post
 
 Food redistributors and restaurants can register on our website by providing a username and password. They can log in using the credentials they created. They can reset their username and password for the account.
 
-* As a food redistributor, I want to create a food redistrbutor account by providing a business email, username and password.
+* As a food redistributor, I want to create a food redistributor account by providing a business email, username and password.
 * As a food redistributor, I want to log into my account using my distribution name and password.
 * As a food redistributor, I want to reset my account via email if I forget my password or username.
 * As a food redistributor, I want to customize distribution center page, including edit description and upload photos.
@@ -87,12 +87,22 @@ A registered restaurant can create a post specifying that food is available for 
 
 ## Search for Food - Individual
 
+An individual will be able to search for food availability based on geographical location, food type/cuisine, and dietary restrictions using tags/filters.
+
 ## Donate Food - Individual
+
+An individual will be able to connect with a food redistribution center and donate excess food.
 
 ## Connect with Others - Individual
 
 ## Volunteer - Individual
 
+An individual will be able to sign up to volunteer for a food redistribution center (time and place will depend on the needs advertised by the food redistribution center itself).
+
 ## Authenticate Food Redistributors/Restaurants - Administrator
 
+The administration will be able to authenticate/screen food redistribution centers and restaurants who are interested in signing up for the platform to prevent fake profiles.
+
 ## Moderate Social Platform - Administrator
+
+The administration will be able to remove/delete posts, comments, photos, profiles, or any other content on the interactive calendar if it is flagged as inappropriate.
