@@ -35,11 +35,35 @@ The administrator is a user who has the ability to modify and delete/remove post
 
 ## Post on Social Platform - Food Redistributor
 
+Food redistributors can post and create events on the interactive calendar to advertise events that they are hosting, gathering volunteers and connect with other restaurants or individuals on the platform.
+
+* As a food redistributor, I want to be able to access the interactive calendar to look at the events that are being hosted.
+* As a food redistributor, I want to be able to create new events on the calendar and provide information about the event being conducted.
+* As a food redistributor, I want to be able to create posts to convene volunteers for an event or for the food redistribution organization itself. 
+* As a food redistributor, I want to connect with other restaurants and food donators as a part of organizing an event.
+
 ## Finalize Meet Time - Food Redistributor
+
+Food redistributors can respond(confirm a meet time) to posts made by the restaurants about the food availability for pick up.
+
+* As a food redistributor, I want to be notified when a restaurant posts about food availability for donation.
+* As a food distributor, I want to be able to select one of the restaurant-specified time slots for food pick-up and confirm it.
+* As a food redistributor, I want the restaurant to be notified when I confirm an available time slot.
 
 ## Post Available Meet Time - Restaurant
 
+While creating posts about food availability for donations, restaurants can tag their available time slots for the food to be picked up.
+
+* As a restaurant, I want to post time slots in which food can be picked up by redistributors.
+* As a restaurant, I want to be able to get a confirmation receipt, when a food redistributor has selected and confirmed a time slot for food pick-up. 
+
 ## Post Available Food - Restaurant
+
+A registered restaurant can create a post specifying that food is available for donation. This post will be pushed as a notification to all the food redistributors who are at a reasonable proximity to the restaurant.
+
+* As a restaurant, I want to be able to post about availability of food for donation to food redistributors.
+* As a restaurant, I want to specify information about the type, cuisine, quantity of food and other crucial information while creating a post.
+* As a restaurant, I want food redistributors to be notified of my post, so that it can be picked up in a timely manner.
 
 ## Search for Food - Individual
 
