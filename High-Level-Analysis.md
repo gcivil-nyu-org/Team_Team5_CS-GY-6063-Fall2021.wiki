@@ -35,8 +35,7 @@ The administrator is a user who has the ability to modify and delete/remove post
 
 Food redistributors and restaurants can register on our website by providing a username and password. They can log in using the credentials they created. They can reset their username and password for the account.
 
-* As a food redistributor, I want to be able to create a food redistrbutor account by providing a business email, username and password.
-* As a food redistributor, I want to be able to log into my account using my distribution name and password.
+* As a food redistributor, I want to be able to create a food redistrbutor account by providing a business email, username and password. * As a food redistributor, I want to be able to log into my account using my distribution name and password.
 * As a food redistributor, I want to be able to reset my account via email if I forget my password or username.
 * As a food redistributor, I want to customize distribution center page, including edit description and upload photos.
 * As a food redistributor, I want to update the distribution center profile such as the name, location, business hours, and phone numbers.
