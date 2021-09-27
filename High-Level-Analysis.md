@@ -51,7 +51,7 @@ By claiming the food redistributor page, the food redistributor will be able to 
 * As a restaurant, I want to be able to update the restaurant profile such as the restaurant name, location, business hours, and phone numbers.
 * As a restaurant, I want to be able to submit supporting documentation to verify my authenticity to build trust with food redistributors.
 
-By claiming the restaurant page, the food restaurant will be able to gain access to food redistributor information, set meeting times, and post available food to be donated.
+By claiming the restaurant page, the food restaurant will be able to gain access to food redistributor information, post meeting times, and post available food to be donated.
 
 ## Post on Social Platform - Food Redistributor
 
