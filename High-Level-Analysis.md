@@ -35,7 +35,7 @@ The administrator is a user who has the ability to modify and delete/remove post
 
 ## Post on Social Platform - Food Redistributor
 
-Food redistributors can post and create events on the interactive calendar to advertise events that they are hosting, gathering volunteers and connect with other restaurants or individuals on the platform.
+Food redistributors can post and create events on the interactive calendar to advertise events that they are hosting, convene volunteers and connect with other restaurants or individuals on the platform.
 
 * As a food redistributor, I want to be able to access the interactive calendar to look at the events that are being hosted.
 * As a food redistributor, I want to be able to create new events on the calendar and provide information about the event being conducted.
