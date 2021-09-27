@@ -6,17 +6,17 @@ Welcome to the Team_Team5_CS-GY-6063-Fall2021 wiki!
 
 # User Personas
 
-There are three types of users: Food Redistributors (organizational-level), Restaurants (organizational-level), and Individual (single-person).
+There are three types of users: Food Redistributors (organizational-level), Restaurants (organizational-level), and Individuals (single-person).
 
 
 ## Food Redistributor
 
-A food redistributor can create an account and customize their profile with photos and information about their organization (such as a business email, phone number, open hours, and location). This type of user can post on the interactive calendar to advertise events they are hosting (such as a free holiday meal, food giveaways, etc), solicit volunteers, or communicate with the other users on the platform. They can also search for restaurants or other types of food donators by searching in their nearby area, or filtering by food type/cuisine, or filtering by dietary restrictions (this can include but is not limited to: gluten free, dairy free, vegetarian, vegan, Kosher, Halal). After selecting restaurants of interest, this user can see what times the restaurant has posted availability for donation. This user can select time slots, which will confirm to the restaurant/food donator that volunteers representing this organization will arrive at the scheduled time and pick up the food. This type of user can also flag posts or profiles as inappropriate.
+A food redistributor can create an account and customize their profile with photos and information about their organization (such as a business email, phone number, open hours, and location). This type of user can post on the interactive calendar to advertise events they are hosting (such as a free holiday meal, food giveaways, etc), solicit volunteers, or communicate with the other users on the platform. They can also search for restaurants or other types of food donators by searching in their nearby area, or filtering by food type/cuisine, or filtering by dietary restrictions (this can include but is not limited to: gluten-free, dairy-free, vegetarian, vegan, Kosher, Halal). After selecting restaurants of interest, this user can see what times the restaurant has posted availability for donation. This user can select time slots, which will confirm to the restaurant/food donator that volunteers representing this organization will arrive at the scheduled time slot and pick up the food. This type of user can also flag posts or profiles as inappropriate.
 
 
 ## Restaurant
 
-A restaurant can create an account and customize their profile with photos and information about their organization (such as a business email, phone number, open hours, and location). This type of user can post on the interactive calendar to advertise events they are hosting, or connect with other users on the platform to coordinate food delivery. This type of user will be able to post specific time slots they will have food available for donation, and tag the type of food they have (cuisine, dietary restrictions, etc). When a redistributor selects a time, the restaurant will be able to see that a specific organization will be arriving at that time to pick up the food. This type of user can also flag posts or profiles as inappropriate.
+A restaurant can create an account and customize its profile with photos and information about its organization (such as a business email, phone number, open hours, and location). This type of user can post on the interactive calendar to advertise events they are hosting, or connect with other users on the platform to coordinate food delivery. This type of user will be able to post specific time slots they will have food available for donation, and tag the type of food they have (cuisine, dietary restrictions, etc). When a redistributor selects a time, the restaurant will be able to see that a specific organization will be arriving at that time to pick up the food. This type of user can also flag posts or profiles as inappropriate.
 
 
 ## Individual
