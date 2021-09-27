@@ -1,6 +1,6 @@
 Welcome to the Team_Team5_CS-GY-6063-Fall2021 wiki!
 
-# High Level Context Diagram
+# High-Level Context Diagram
 
 ![se drawio-2](https://user-images.githubusercontent.com/33527580/134794326-c91a57b4-38dd-43ce-bbfb-7742fc61e237.png)
 
@@ -21,7 +21,7 @@ A restaurant can create an account and customize its profile with photos and inf
 
 ## Individual
 
-An individual can create an account. This type of user can view the interactive calendar and reach out to organizations who are soliciting volunteers. They can also search for redistribution centers or restaurants using the same map/search feature the food redistributors use, and filter by food type/cuisine and dietary restrictions as mentioned before. This type of user can also flag posts or profiles as inappropriate.
+An individual can create an account. This type of user can view the interactive calendar and reach out to organizations that are soliciting volunteers. They can also search for redistribution centres or restaurants using the same map/search feature the food redistributors use, and filter by food type/cuisine and dietary restrictions as mentioned before. This type of user can also flag posts or profiles as inappropriate.
 
 
 ## Administrator 
@@ -50,7 +50,7 @@ Food redistributors can respond(confirm a meet time) to posts made by the restau
 * As a food distributor, I want to be able to select one of the restaurant-specified time slots for food pick-up and confirm it.
 * As a food redistributor, I want the restaurant to be notified when I confirm an available time slot.
 
-## Post Available Meet Time - Restaurant
+## Post-Available Meet Time - Restaurant
 
 While creating posts about food availability for donations, restaurants can tag their available time slots for the food to be picked up.
 
@@ -59,11 +59,11 @@ While creating posts about food availability for donations, restaurants can tag 
 
 ## Post Available Food - Restaurant
 
-A registered restaurant can create a post specifying that food is available for donation. This post will be pushed as a notification to all the food redistributors who are at a reasonable proximity to the restaurant.
+A registered restaurant can create a post specifying that food is available for donation. This post will be pushed as a notification to all the food redistributors who are in reasonable proximity to the restaurant.
 
-* As a restaurant, I want to be able to post about availability of food for donation to food redistributors.
+* As a restaurant, I want to be able to post about the availability of food for donation to food redistributors.
 * As a restaurant, I want to specify information about the type, cuisine, quantity of food and other crucial information while creating a post.
-* As a restaurant, I want food redistributors to be notified of my post, so that it can be picked up in a timely manner.
+* As a restaurant, I want food redistributors to be notified of my post so that it can be picked up in a timely manner.
 
 ## Search for Food - Individual
 
