@@ -42,7 +42,7 @@ Food redistributors and restaurants can register on our website by providing a u
 * As a food redistributor, I want to update the distribution center profile such as the name, location, business hours, and phone numbers.
 * As a food redistributor, I want to submit supporting documentation to verify my authenticity to build trust with restaurants.
 
-By claiming the food redistributor page, the food redistributor will be able to gain access to restaurants information, finalize meeting time, and post events and announcements on the social media platform.
+By claiming the food redistributor page, the food redistributor will be able to gain access to restaurants information, finalize meeting time, and post events/announcements on the social media platform.
 
 * As a restaurant, I want to be able to sign up a restaurant account by providing a business email, username and password.
 * As a restaurant, I want to be able to log into my account using the restaurant name and password.
