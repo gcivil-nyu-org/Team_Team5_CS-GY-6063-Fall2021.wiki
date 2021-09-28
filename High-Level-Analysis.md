@@ -89,9 +89,15 @@ A registered restaurant can create a post specifying that food is available for 
 
 An individual will be able to search for food availability based on geographical location, food type/cuisine, and dietary restrictions using tags/filters.
 
+* As an individual, I want to use the search feature to find restaurants or food pantries/banks/soup kitchens that are distributing food.
+* As an individual, I want to be able to filter the search results by geographical proximity, food type/cuisine, and dietary restrictions.
+
 ## Donate Food - Individual
 
 An individual will be able to connect with a food redistribution center and donate excess food.
+
+* As an individual, I want to be able to coordinate with a food redistribution center that is soliciting donations.
+* As an individual, I want to be able to donate my excess food to the food redistribution center I have connected and coordinated with.
 
 ## Connect with Others - Individual
 
@@ -99,10 +105,18 @@ An individual will be able to connect with a food redistribution center and dona
 
 An individual will be able to sign up to volunteer for a food redistribution center (time and place will depend on the needs advertised by the food redistribution center itself).
 
+* As an individual, I want to be able to sign up for a specific time slot to volunteer my time for a food redistribution center that I have found that needs volunteers.
+
 ## Authenticate Food Redistributors/Restaurants - Administrator
 
 The administration will be able to authenticate/screen food redistribution centers and restaurants who are interested in signing up for the platform to prevent fake profiles.
 
+* As the admin, I want to be able to ensure real restaurants and real food redistribution centers are the only profiles that are on the platform.
+* As the admin, I want to be able to cross-check the name and other business information to ensure the profile is legitimate.
+
 ## Moderate Social Platform - Administrator
 
 The administration will be able to remove/delete posts, comments, photos, profiles, or any other content on the interactive calendar if it is flagged as inappropriate.
+
+* As the admin, I want to be able to be notified of posts that have been flagged by the community as inappropriate.
+* As the admin, I want to be able to delete any comments, posts, photos, profiles, or any other content that has been flagged.
