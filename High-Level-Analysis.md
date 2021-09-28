@@ -2,7 +2,7 @@ Welcome to the Team_Team5_CS-GY-6063-Fall2021 wiki!
 
 # High-Level Context Diagram
 
-![se drawio-2](https://user-images.githubusercontent.com/33527580/134794326-c91a57b4-38dd-43ce-bbfb-7742fc61e237.png)
+![134794326-c91a57b4-38dd-43ce-bbfb-7742fc61e237](https://user-images.githubusercontent.com/33527580/135170249-d1e67ecb-0b22-4ad1-b543-37de9f23f548.png)
 
 # User Personas
 
